@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="tk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Milli Antivirus — kompýuteriňiz we fleşkaňyz üçin gorag</title>
+  <meta name="description" content="Milli Antivirus — Windows üçin antiwirus. Wiruslary, shortcut wirusyny, zyýanly skriptleri we aldawly faýllary tapýar.">
+  <meta name="theme-color" content="#0A6B3D">
+  <meta property="og:title" content="Milli Antivirus">
+  <meta property="og:description" content="Windows üçin antiwirus: fleşka wiruslaryny, shortcut wirusyny we zyýanly skriptleri tapýar.">
+  <meta property="og:image" content="assets/icon.svg">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="Milli Antivirus">
+        <img src="assets/icon.svg" alt="" width="36" height="36">
+        <span class="brand__text"><b>Milli</b> Antivirus</span>
+      </a>
+      <nav class="nav" aria-label="Esasy menýu">
+        <a href="#features" data-i18n="nav.features">Aýratynlyklar</a>
+        <a href="#usb" data-i18n="nav.usb">Fleşka goragy</a>
+        <a href="#startup" data-i18n="nav.startup">Awtoýüklenme</a>
+        <a href="#editions" data-i18n="nav.editions">Wersiýalar</a>
+        <a href="#faq" data-i18n="nav.faq">Sorag-jogap</a>
+      </nav>
+      <div class="topbar__actions">
+        <div class="lang" role="group" aria-label="Dil / Язык / Language">
+          <button type="button" data-lang="tk" aria-pressed="true">TM</button>
+          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--small" href="#download" data-i18n="nav.download">Ýükle</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Windows 10/11 üçin · Beta 0.6.0</p>
+          <h1 data-i18n="hero.title">Kompýuteriňiz we fleşkaňyz üçin ygtybarly gorag</h1>
+          <p class="lead" data-i18n="hero.lead">Milli Antivirus wiruslary, shortcut wirusyny, zyýanly skriptleri we aldawly faýllary tapýar. Ähli barlag kompýuteriňiziň içinde geçýär.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#download">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.4 4.5v7H3zm0 13 7.4 1v-7H3zm8.3 1.1L21 21v-8.5h-9.7zm0-15.2v7.1H21V3z"/></svg>
+              <span data-i18n="hero.cta">Mugt ýükle</span>
+            </a>
+            <a class="btn btn--outline" href="#features" data-i18n="hero.secondary">Aýratynlyklar</a>
+          </div>
+          <ul class="checks">
+            <li data-i18n="hero.c1">Internetsiz barlag</li>
+            <li data-i18n="hero.c2">Faýllaryňyz hiç ýere iberilmeýär</li>
+            <li data-i18n="hero.c3">Windows Defender bilen bilelikde işleýär</li>
+          </ul>
+        </div>
+
+        <figure class="mock">
+          <div class="app" aria-hidden="true">
+            <div class="app__titlebar">
+              <img src="assets/icon.svg" alt="" width="16" height="16"><span>Milli Antivirus</span>
+              <i></i><i></i><i></i>
+            </div>
+            <div class="app__body">
+              <aside class="app__side">
+                <span class="is-active" data-i18n="ui.home">Baş sahypa</span>
+                <span data-i18n="ui.scan">Barlag</span>
+                <span data-i18n="ui.startup">Awtoýüklenme</span>
+                <span data-i18n="ui.quarantine">Karantin</span>
+                <span data-i18n="ui.history">Taryh</span>
+                <span data-i18n="ui.settings">Sazlamalar</span>
+              </aside>
+              <div class="app__main">
+                <div class="status">
+                  <div class="status__shield"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6zM9 12l2 2 4-4"/></svg></div>
+                  <div>
+                    <strong data-i18n="ui.status">Kompýuteriňiz goragly</strong>
+                    <small data-i18n="ui.last">Soňky barlag: şu gün, 10:42</small>
+                  </div>
+                </div>
+                <div class="app__buttons">
+                  <span class="ui-btn ui-btn--primary" data-i18n="ui.quick">Çalt barlag</span>
+                  <span class="ui-btn" data-i18n="ui.full">Doly barlag</span>
+                </div>
+                <div class="drive">
+                  <div class="drive__icon"><svg viewBox="0 0 24 24"><path d="M9 3v4M15 3v4M7 7h10v5a5 5 0 0 1-10 0zM12 17v4"/></svg></div>
+                  <div class="drive__text">
+                    <strong>USB DISK (E:)</strong>
+                    <small data-i18n="ui.drive">Fleşka barlandy: 248 faýl</small>
+                  </div>
+                  <span class="pill pill--bad" data-i18n="ui.found">1 howp</span>
+                </div>
+                <div class="app__stats">
+                  <div><b>12 480</b><small data-i18n="ui.scanned">barlanan faýl</small></div>
+                  <div><b>3</b><small data-i18n="ui.blocked">tapylan howp</small></div>
+                  <div><b>2026.12.22</b><small data-i18n="ui.db">wirus bazasy</small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption data-i18n="ui.caption">Programmanyň penjiresi: türkmen, rus we iňlis dillerinde, ýagty we garaňky temaly.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Facts from our own tests -->
+    <section class="facts" aria-label="Synag netijeleri">
+      <div class="wrap">
+        <div class="facts__grid">
+          <div class="fact"><strong>23 958</strong><span data-i18n="facts.files">Windows ulgam faýly barlandy</span></div>
+          <div class="fact"><strong>0</strong><span data-i18n="facts.fp">ýalňyş duýduryş</span></div>
+          <div class="fact"><strong>≈900</strong><span data-i18n="facts.speed">faýl / sekunt</span></div>
+          <div class="fact"><strong>6</strong><span data-i18n="facts.methods">barlag usuly</span></div>
+        </div>
+        <p class="facts__note" data-i18n="facts.note">C:\Windows\System32 papkasynda geçirilen öz synagymyzyň netijeleri.</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="features.eyebrow">Aýratynlyklar</p>
+          <h2 data-i18n="features.title">Köp gatlakly gorag</h2>
+          <p class="section__lead" data-i18n="features.lead">Her faýl birnäçe usul bilen barlanýar. Netije düşnükli: Arassa, Şübheli ýa-da Zyýanly — sebäbi bilen.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3 data-i18n="f1.title">Signatura barlagy</h3>
+            <p data-i18n="f1.text">SHA-256 hash we YARA düzgünleri bilen belli wiruslary anyk tapýar.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.1A6 6 0 0 0 12 3zM9.5 21h5"/></svg></div>
+            <h3 data-i18n="f2.title">Akylly heuristika</h3>
+            <p data-i18n="f2.text">Entek bazada ýok wiruslary hem häsiýeti boýunça tanaýar: gysylan kod, başga programma kod salmak, gizlin ýüklemek.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 14l2 2 4-4"/></svg></div>
+            <h3 data-i18n="f3.title">Aldawly faýl atlary</h3>
+            <p data-i18n="f3.text">„surat.jpg.exe“ ýaly goşa giňeltmeleri, ters ýazylan atlary we resminama bolup görünýän programmalary tapýar.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6zM9 12l2 2 4-4"/></svg></div>
+            <h3 data-i18n="f4.title">Sanly gol barlagy</h3>
+            <p data-i18n="f4.text">Microsoft we beýleki ygtybarly öndürijileriň gol çekilen programmalaryna ýalňyş duýduryş bermeýär.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M9 3v4M15 3v4M7 7h10v5a5 5 0 0 1-10 0zM12 17v4"/></svg></div>
+            <h3 data-i18n="f5.title">Fleşka dakylanda awtomatik barlag</h3>
+            <p data-i18n="f5.text">Fleşkany dakan badyňyza Milli Antivirus ony özi barlaýar, shortcut wirusynyň gizlän papkalaryny dikeldýär we netijäni görkezýär.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M5 8h14v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM3 4h18v4H3zM10 12h4"/></svg></div>
+            <h3 data-i18n="f6.title">Karantin</h3>
+            <p data-i18n="f6.text">Tapylan faýllar pozulmaýar: şifrlenip howpsuz ýere geçirilýär. Islän wagtyňyz dikeldip bilersiňiz.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/></svg></div>
+            <h3 data-i18n="f7.title">Hakyky wagtda gorag</h3>
+            <p data-i18n="f7.text">Faýllar ýazylan badyna, programmalar başlan badyna barlanýar. Belli wirus derrew karantine geçirilýär, şübheli faýl barada habar berilýär.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div>
+            <h3 data-i18n="f8.title">ClamAV — ikinji motor</h3>
+            <p data-i18n="f8.text">Açyk çeşmeli ClamAV hem programmanyň içinde. Onuň bazasy internetden aýratyn ýüklenýär; Türkmenistanda ýüklemek häzirlikçe mümkin däl.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h7M4 18h7M15 16l2 2 4-5"/></svg></div>
+            <h3 data-i18n="f9.title">Kadadan çykarmalar</h3>
+            <p data-i18n="f9.text">Ynanýan papkalaryňyzy we faýllaryňyzy barlagdan çykaryp bilersiňiz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- USB threats -->
+    <section class="section section--tint" id="usb">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="usb.eyebrow">Fleşka goragy</p>
+          <h2 data-i18n="usb.title">Fleşka wiruslary nähili işleýär?</h2>
+          <p class="section__lead" data-i18n="usb.lead">Kompýuterden kompýutere fleşka arkaly geçýän iň ýygy duş gelýän howplar — we Milli Antivirus olary nädip tanaýar.</p>
+        </div>
+        <div class="threats">
+          <article class="threat">
+            <span class="threat__tag">.lnk</span>
+            <h3 data-i18n="t1.title">Shortcut wirusy</h3>
+            <p data-i18n="t1.what">Papkalaryňyz birden gizlenýär, ýerine şol atda gysga ýollar (.lnk) peýda bolýar. Olary açanyňyzda wirus işe girýär.</p>
+            <p class="threat__fix" data-i18n="t1.fix">Skript işledýän we papka açýan .lnk faýllaryny tanaýar.</p>
+          </article>
+          <article class="threat">
+            <span class="threat__tag">.inf</span>
+            <h3>autorun.inf</h3>
+            <p data-i18n="t2.what">Fleşkanyň kökündäki bu faýl fleşka açylanda programmany özbaşdak işletmäge synanyşýar.</p>
+            <p class="threat__fix" data-i18n="t2.fix">Programma işledýän autorun.inf faýllaryny görkezýär.</p>
+          </article>
+          <article class="threat">
+            <span class="threat__tag">.jpg.exe</span>
+            <h3 data-i18n="t3.title">Goşa giňeltme</h3>
+            <p data-i18n="t3.what">„dynç-alyş.jpg.exe“ surat ýaly görünýär, emma aslynda programma.</p>
+            <p class="threat__fix" data-i18n="t3.fix">Faýlyň hakyky görnüşini gizleýän atlary tapýar.</p>
+          </article>
+          <article class="threat">
+            <span class="threat__tag">.vbs</span>
+            <h3 data-i18n="t4.title">Ýaýraýan skriptler</h3>
+            <p data-i18n="t4.what">.vbs we .js skriptleri özüni her dakylan fleşka göçürýär we faýllary gizleýär.</p>
+            <p class="threat__fix" data-i18n="t4.fix">Diskleri sanap, özüni göçürýän skriptleri tanaýar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Startup programs -->
+    <section class="section" id="startup">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow"><span data-i18n="st.eyebrow">Awtoýüklenme</span><span class="badge-new" data-i18n="new">Täze</span></p>
+          <h2 data-i18n="st.title">Windows bilen bile näme işe girýär — hemmesi göz öňünde</h2>
+          <p class="section__lead" data-i18n="st.lead">Wiruslar kompýuter her açylanda işe girmek üçin özlerini awtoýüklenmä ýazýarlar. Milli Antivirus şol ýerleriň hemmesini bir sanawda görkezýär we her programmany barlaýar.</p>
+          <ul class="ticks">
+            <li data-i18n="st.l1">Reýestr (Run, RunOnce), awtoýüklenme bukjalary, meýilleşdirilen işler, hyzmatlar we Windows-a giriş</li>
+            <li data-i18n="st.l2">Her programma skaner motory we sanly goly boýunça barlanýar: gizlin PowerShell, internetden ýükleýän buýruklar we wagtlaýyn bukjadan işleýän programmalar bellenýär</li>
+            <li data-i18n="st.l3">Gerek däl programmany öçüriň, howplysyny pozuň ýa-da karantine geçiriň — işläp duran bolsa-da</li>
+            <li data-i18n="st.l4">Pozulan her ýazgynyň ätiýaçlyk nusgasy saklanýar we bir düwme bilen yzyna getirilýär</li>
+          </ul>
+        </div>
+        <figure class="startup-mock" aria-hidden="true">
+          <div class="app">
+            <div class="app__titlebar">
+              <img src="assets/icon.svg" alt="" width="16" height="16"><span data-i18n="st.window">Milli Antivirus · Awtoýüklenme</span>
+              <i></i><i></i><i></i>
+            </div>
+            <div class="srows">
+              <div class="srow srow--head"><span data-i18n="st.c.name">Ady we buýrugy</span><span data-i18n="st.c.check">Barlag</span><span data-i18n="st.c.state">Ýagdaýy</span></div>
+              <div class="srow srow--sel">
+                <span><b>WinUpdateHelper</b><small>wscript.exe C:\Users\Public\upd.vbs</small></span>
+                <span class="pill pill--bad" data-i18n="st.bad">Howply</span>
+                <span class="state state--run" data-i18n="st.running">işleýär</span>
+              </div>
+              <div class="srow">
+                <span><b>ChromeUpdateTask</b><small>powershell -w hidden -enc SQBFAFgA…</small></span>
+                <span class="pill pill--warn" data-i18n="st.warn">Şübheli</span>
+                <span class="state state--on" data-i18n="st.on">Açyk</span>
+              </div>
+              <div class="srow">
+                <span><b>OneDrive</b><small>Microsoft Corporation</small></span>
+                <span class="pill pill--ok" data-i18n="st.ok">Howp ýok</span>
+                <span class="state state--on" data-i18n="st.on">Açyk</span>
+              </div>
+              <div class="srow">
+                <span><b>Telegram Desktop</b><small>Telegram FZ-LLC</small></span>
+                <span class="pill pill--ok" data-i18n="st.ok">Howp ýok</span>
+                <span class="state" data-i18n="st.off">Öçük</span>
+              </div>
+              <div class="sactions">
+                <span data-i18n="st.a.off">Öçür</span>
+                <span data-i18n="st.a.remove">Poz</span>
+                <span class="danger" data-i18n="st.a.quarantine">Karantine geçir</span>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Editions -->
+    <section class="section" id="editions">
+      <div class="wrap">
+        <div class="section__head section__head--center">
+          <p class="eyebrow" data-i18n="ed.eyebrow">Wersiýalar</p>
+          <h2 data-i18n="ed.title">Özüňize laýyk wersiýany saýlaň</h2>
+          <p class="section__lead" data-i18n="ed.lead">Beta wersiýa häzir mugt. Doly wersiýa lisenziýa bilen çykar.</p>
+        </div>
+        <div class="plans">
+          <article class="plan plan--main">
+            <span class="plan__badge" data-i18n="ed.beta.status">Häzir elýeterli</span>
+            <h3>Milli Antivirus Beta</h3>
+            <p class="plan__price" data-i18n="ed.beta.price">Mugt</p>
+            <ul>
+              <li data-i18n="ed.beta.l1">Signatura we YARA barlagy</li>
+              <li data-i18n="ed.beta.l2">Heuristika: programmalar, skriptler, faýl atlary</li>
+              <li data-i18n="ed.beta.l3">Fleşkany we islendik papkany barlamak</li>
+              <li data-i18n="ed.beta.l4">Netije sebäbi bilen: Arassa, Şübheli, Zyýanly</li>
+              <li data-i18n="ed.beta.l5">Fleşka dakylanda awtomatik barlag we karantin</li>
+              <li data-i18n="ed.beta.l6">ZIP arhiwleriniň içini barlamak</li>
+              <li data-i18n="ed.beta.l7">Awtoýüklenme dolandyryşy: öçürmek, pozmak, karantin</li>
+              <li data-i18n="ed.beta.l9">Hakyky wagtda gorag we ClamAV motory</li>
+              <li data-i18n="ed.beta.l8">Türkmen dilinde gurnaýjy (MSI)</li>
+            </ul>
+            <a class="btn btn--block" href="#download" data-i18n="ed.beta.cta">Ýükle</a>
+          </article>
+          <article class="plan">
+            <span class="plan__badge plan__badge--soon" data-i18n="ed.pro.status">Işlenip düzülýär</span>
+            <h3>Milli Antivirus Pro</h3>
+            <p class="plan__price" data-i18n="ed.pro.price">Ýakyn wagtda</p>
+            <ul>
+              <li data-i18n="ed.pro.l1">Beta wersiýanyň ähli mümkinçilikleri</li>
+              <li data-i18n="ed.pro.l4">Grafiki interfeýs: türkmen, rus, iňlis dillerinde</li>
+              <li data-i18n="ed.pro.l5">Wirus bazasynyň awtomatik täzelenmegi</li>
+              <li data-i18n="ed.pro.l6">14 günlük mugt synag</li>
+              <li data-i18n="ed.pro.l7">Ygtyýarnama açary we promokodlar</li>
+            </ul>
+            <span class="btn btn--block btn--disabled" aria-disabled="true" data-i18n="soon">Ýakyn wagtda</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section--tint" id="how">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="how.eyebrow">Başlamak</p>
+          <h2 data-i18n="how.title">Üç ädimde barlaň</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n">1</span>
+            <h3 data-i18n="s1.title">Ýükläň</h3>
+            <p data-i18n="s1.text">Milli-Antivirus-0.6.0-x64.msi gurnaýjysyny ýükläň we açyň.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">2</span>
+            <h3 data-i18n="s2.title">Gurnaň</h3>
+            <p data-i18n="s2.text">„Indiki“ we „Gurna“ düwmelerine basyň. Gorag hyzmaty özi gurnalyp işe başlaýar — başga hiç zat gerek däl.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">3</span>
+            <h3 data-i18n="s3.title">Fleşka dakyň</h3>
+            <p data-i18n="s3.text">Milli Antivirus ony özi barlaýar, howplary karantine geçirýär we size netijäni görkezýär.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="cta" id="download">
+      <div class="wrap cta__inner">
+        <img src="assets/icon.svg" alt="" width="104" height="104">
+        <div class="cta__text">
+          <h2 data-i18n="dl.title">Milli Antivirus 0.6.0 (beta)</h2>
+          <p class="cta__meta" data-i18n="dl.meta">Windows 10/11 · 64-bit · MSI gurnaýjy · 28 MB</p>
+          <p data-i18n="dl.note">Beta wersiýa mugt. Gurnaýjy goragy özi gurnap işe goýberýär; zerur bolan ähli zat içinde. Programmany türkmen, rus ýa-da iňlis dilindäki penjireden dolandyrýarsyňyz.</p>
+          <p class="cta__alt"><a href="https://github.com/Esca6585dev/milli-antivirus-releases/releases/latest" data-i18n="dl.zip">Gurnaýjysyz ZIP bukja hem bar</a></p>
+        </div>
+        <a class="btn btn--light btn--big" href="https://github.com/Esca6585dev/milli-antivirus-releases/releases/latest">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+          <span data-i18n="dl.button">Ýükle</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap wrap--narrow">
+        <div class="section__head section__head--center">
+          <p class="eyebrow" data-i18n="faq.eyebrow">Kömek</p>
+          <h2 data-i18n="faq.title">Sorag-jogap</h2>
+        </div>
+        <details>
+          <summary data-i18n="q1">Milli Antivirus mugtmy?</summary>
+          <p data-i18n="a1">Beta wersiýa mugt. Doly wersiýa lisenziýa bilen bolar, synag möhleti hem berler.</p>
+        </details>
+        <details>
+          <summary data-i18n="q2">Windows Defender-i öçürmelimi?</summary>
+          <p data-i18n="a2">Ýok. Beta wersiýa Windows Defender bilen bilelikde ulanmak üçin niýetlenen.</p>
+        </details>
+        <details>
+          <summary data-i18n="q3">Android (APK) wersiýasy barmy?</summary>
+          <p data-i18n="a3">Häzirlikçe ýok: Milli Antivirus diňe Windows 10/11 üçin.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4">Faýllarymy pozarmy?</summary>
+          <p data-i18n="a4">Ýok. Tapylan faýl ilki şifrlenip karantine geçirilýär. Islän wagtyňyz „Karantin“ sahypasyndan yzyna dikeldip bilersiňiz.</p>
+        </details>
+        <details>
+          <summary data-i18n="q5">Barlamak üçin internet gerekmi?</summary>
+          <p data-i18n="a5">Gerek däl. Ähli barlag kompýuteriňiziň içinde geçýär, faýllaryňyz hiç ýere iberilmeýär.</p>
+        </details>
+        <details>
+          <summary data-i18n="q6">Awtoýüklenmeden pozan programmamy yzyna getirip bolarmy?</summary>
+          <p data-i18n="a6">Hawa. Pozulan her ýazgynyň ätiýaçlyk nusgasy saklanýar: „Awtoýüklenme“ sahypasyndaky „Pozulan ýazgylar“ düwmesi bilen yzyna getiriň. Karantine geçirilen programmany „Karantin“ sahypasyndan hem dikeltmeli.</p>
+        </details>
+        <details>
+          <summary data-i18n="q7">Programmany nädip aýyrmaly?</summary>
+          <p data-i18n="a7">Windows Sazlamalarynda „Programmalar“ bölümine giriň, Milli Antivirus-y saýlap „Aýyr“ düwmesine basyň. Gorag hyzmaty hem aýrylýar; karantin we sazlamalar C:\ProgramData\Milli bukjasynda galýar.</p>
+        </details>
+        <details>
+          <summary data-i18n="q8">Windows „Windows protected your PC“ diýse näme etmeli?</summary>
+          <p data-i18n="a8">Gurnaýjy entek sanly gol bilen tassyklanmadyk, şonuň üçin Windows duýduryş berýär. Faýly diňe şu saýtdan ýükläň, soň „More info“ → „Run anyway“ basyň.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Milli Antivirus">
+          <img src="assets/icon.svg" alt="" width="32" height="32">
+          <span class="brand__text"><b>Milli</b> Antivirus</span>
+        </a>
+        <p data-i18n="footer.about">Windows üçin antiwirus: kompýuteriňizi we fleşkaňyzy wiruslardan goraýar.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.product">Önüm</h4>
+        <a href="#features" data-i18n="nav.features">Aýratynlyklar</a>
+        <a href="#usb" data-i18n="nav.usb">Fleşka goragy</a>
+        <a href="#startup" data-i18n="nav.startup">Awtoýüklenme</a>
+        <a href="#editions" data-i18n="nav.editions">Wersiýalar</a>
+      </div>
+      <div>
+        <h4 data-i18n="footer.help">Kömek</h4>
+        <a href="#how" data-i18n="footer.start">Başlamak</a>
+        <a href="#faq" data-i18n="nav.faq">Sorag-jogap</a>
+        <a href="#download" data-i18n="nav.download">Ýükle</a>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© 2026 Milli Antivirus</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
